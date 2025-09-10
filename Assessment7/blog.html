@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">My Blog review and suggestion</div>
+    <nav>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#comments">Comments</a></li>
+      </ul>
+    </nav>
+    <button id="menu-toggle" class="menu-toggle">☰</button>
+    <button id="theme-toggle" class="theme-toggle">🌙</button>
+  </header>
+
+  <!-- Blog Content -->
+  <main class="container">
+    <article class="blog-post">
+      <h1>Rajinder Nagar Metro station</h1>
+      <p>
+        ना जाने किस तनाव में होते है,
+        ना जाने कितनी थकान में होते है,
+        अगर मेट्रो में सीट मिल जाये
+        तो सुकून भरी जहान में होते है।
+
+
+      </p>
+
+      <!-- Hidden part -->
+      <div id="full-content" style="display:none;">
+        <p>
+          This is the rest of the blog content. It only appears when 
+          you click "Read More". You can put as much content here as you like.
+        </p>
+      </div>
+
+      <button id="read-more" class="btn">Read More</button>
+    </article>
+
+    <!-- Comment Section -->
+    <section id="comments" class="comments-section">
+      <h2>Leave a Comment</h2>
+      <form id="comment-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Comment" required></textarea>
+        <button type="submit" class="btn">Submit</button>
+      </form>
+
+      <div id="comments-list" class="comments-list">
+        
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
